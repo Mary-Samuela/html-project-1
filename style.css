@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h1 {
+  color: #060771;
+  font-size: 50px;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+h2 {
+  color: #060771;
+  font-size: 40px;
+  margin: 15px 0;
+}
+h3 {
+  color: #060771;
+  font-size: 35px;
+  margin: 10px 0;
+}
+p {
+  color: black;
+  font-size: 30px;
+  line-height: 1.6;
+  margin: 20px;
+}
+body {
+  background-color: black;
+}
+.border {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: #ffe08f;
+  max-width: 1250px;
+  max-height: fit-content;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  border: brown 10px solid;
+  border-radius: 50px;
+}
+a {
+  color: #fff;
+  text-decoration: none;
+  background-color: #bf1a1a;
+  gap: 30px;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+nav ul {
+  display: flex;
+  /* flex-wrap: wrap; */
+  gap: 10px;
+  list-style-type: none;
+  justify-content: stretch;
+  background-color: #bf1a1a;
+}
+a:hover {
+  text-decoration: underline;
+  color: yellow;
+}
+img {
+  width: 400px;
+  height: 400px;
+  padding: 50px;
+}
+.image {
+  display: flex;
+}
+div ul li {
+  display: inline-flex;
+  flex-direction: column;
+  background-color: #ff6c0c;
+  list-style-type: none;
+  padding: 10px 30px;
+  border-radius: 30px;
+  margin: 20px;
+  font-size: 30px;
+}
+.about {
+  border: #bf1a1a 10px dotted;
+  padding: 20px;
+}
+div .movie {
+  display: flex;
+  flex-direction: center;
+}
+.table {
+  border: navy 5px double;
+  display: flex;
+  flex-direction: column;
+}
+.table tbody tr {
+  display: flex;
+  justify-content: space-around;
+  font-size: 20px;
+  text-align: left;
+}
+.table thead tr {
+  display: flex;
+  justify-content: space-around;
+  font-size: 30px;
+}
+.table h3 {
+  text-align: center;
+}
+.form {
+  border: blue 5px groove;
+  max-width: 600px;
+  margin: auto;
+  padding: 50px;
+  font-size: 20px;
+}
+#footer {
+  background-color: #bf1a1a;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 20px;
+  color: #fff;
+}
+
+#footer h2 {
+  color: #fff;
+}
+#footer p {
+  color: #fff;
+}
